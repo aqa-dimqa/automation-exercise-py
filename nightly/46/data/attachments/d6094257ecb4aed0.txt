@@ -1,0 +1,135 @@
+INFO:root:Create user: gtaylor@test.arrnel.net
+INFO:root:Send request [POST]: /createAccount
+INFO:httpx:HTTP Request: POST https://automationexercise.com/api/createAccount "HTTP/1.1 200 OK"
+INFO:root:Request
+
+Method: POST
+Endpoint: https://automationexercise.com/api/createAccount
+Headers: {'host': 'automationexercise.com', 'accept': '*/*', 'accept-encoding': 'gzip, deflate', 'connection': 'keep-alive', 'content-type': 'application/x-www-form-urlencoded', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36', 'content-length': '327'}
+
+INFO:root:Response
+
+Status code: 200
+Endpoint: https://automationexercise.com/api/createAccount
+Headers: {'date': 'Mon, 23 Nov 2026 15:33:09 GMT', 'content-type': 'text/html; charset=utf-8', 'content-length': '49', 'connection': 'keep-alive', 'vary': 'Accept,Cookie', 'referrer-policy': 'same-origin', 'x-frame-options': 'DENY', 'x-content-type-options': 'nosniff', 'allow': 'POST, OPTIONS', 'x-powered-by': 'Phusion Passenger(R) 6.2.2', 'status': '200 OK', 'server': 'cloudflare', 'cf-cache-status': 'DYNAMIC', 'report-to': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=oZNb7MpaxusnVe9KHFKT0og0rEfJT0GNgNQHW874MNFW4yZ5BnIw0usnYvx3wJyWcwYrNPOVwfb98SB1qGqlZc1j0o2zd5nlWc3TeYyyn81BcOWOtyeAA5VdQiizCAts4VyjZBWSbKOS"}]}', 'nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'cf-ray': 'a5f13b039e6bc193-PIT', 'alt-svc': 'h3=":443"; ma=86400'}
+
+INFO:root:Send request [GET]: /getUserDetailByEmail
+INFO:httpx:HTTP Request: GET https://automationexercise.com/api/getUserDetailByEmail?email=gtaylor%40test.arrnel.net "HTTP/1.1 200 OK"
+INFO:root:Request
+
+Method: GET
+Endpoint: https://automationexercise.com/api/getUserDetailByEmail?email=gtaylor%40test.arrnel.net
+Headers: {'host': 'automationexercise.com', 'accept': '*/*', 'accept-encoding': 'gzip, deflate', 'connection': 'keep-alive', 'content-type': 'application/x-www-form-urlencoded', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'}
+
+INFO:root:Response
+
+Status code: 200
+Endpoint: https://automationexercise.com/api/getUserDetailByEmail?email=gtaylor%40test.arrnel.net
+Headers: {'date': 'Mon, 23 Nov 2026 15:33:11 GMT', 'content-type': 'text/html; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'vary': 'Accept,Cookie,Accept-Encoding', 'referrer-policy': 'same-origin', 'x-frame-options': 'DENY', 'x-content-type-options': 'nosniff', 'allow': 'PUT, GET, POST, OPTIONS, DELETE', 'x-powered-by': 'Phusion Passenger(R) 6.2.2', 'status': '200 OK', 'nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'server': 'cloudflare', 'cf-cache-status': 'DYNAMIC', 'report-to': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=sRy9g3BwnUczxfxDUMzF1%2FvGlTC3Bi0J88eVoxx6ez5FKLsnhDQHxhM4nltdmwP2NXj5djl%2FmgnU1LoTdxceb5sQ6mclp6QDMxgP%2FyEWDaZjVQe8TqKosKChY6L3sD7UTC7MWI7OrQEl"}]}', 'content-encoding': 'gzip', 'cf-ray': 'a5f13b0ece8cc193-PIT', 'alt-svc': 'h3=":443"; ma=86400'}
+
+INFO:root:Sign in by email = [gtaylor@test.arrnel.net] and password = [12345]
+INFO:root:Send request [GET]: /login
+INFO:httpx:HTTP Request: GET https://automationexercise.com/login "HTTP/1.1 200 OK"
+INFO:root:Request
+
+Method: GET
+Endpoint: https://automationexercise.com/login
+Headers: {'host': 'automationexercise.com', 'accept': '*/*', 'accept-encoding': 'gzip, deflate', 'connection': 'keep-alive', 'content-type': 'application/x-www-form-urlencoded', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'}
+
+INFO:root:Response
+
+Status code: 200
+Endpoint: https://automationexercise.com/login
+Headers: {'date': 'Mon, 23 Nov 2026 15:33:12 GMT', 'content-type': 'text/html; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'vary': 'Cookie,Accept-Encoding', 'referrer-policy': 'same-origin', 'x-frame-options': 'DENY', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Phusion Passenger(R) 6.2.2', 'set-cookie': 'csrftoken=GvEAx3q12FsKhuk1JyKDMkptN7WTYsNCi5RBUNSJgRk3OlOV4nK9kxnOw77XWqWl; expires=Mon, 22 Nov 2027 15:33:12 GMT; Max-Age=31449600; Path=/; SameSite=Lax', 'status': '200 OK', 'nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'server': 'cloudflare', 'cf-cache-status': 'DYNAMIC', 'report-to': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=SWOPMqD%2Fpq9RnVG%2Bk5TBJkht6gugGNqpDAtS6jduY7ttUzHjZvbxrhTZYve1bbsOfrS1SkD5vZhKeyBtCgtDHiw6Fu3jV%2BpHMudMMIOZS3xeIlu%2Bq1g9GZo0sOfxUQJ1fW2YX4rH0TSM"}]}', 'content-encoding': 'gzip', 'cf-ray': 'a5f13b18dfb754ed-PIT', 'alt-svc': 'h3=":443"; ma=86400'}
+
+INFO:root:Send request [POST]: /login
+INFO:httpx:HTTP Request: POST https://automationexercise.com/login "HTTP/1.1 302 Found"
+INFO:httpx:HTTP Request: GET https://automationexercise.com/ "HTTP/1.1 200 OK"
+INFO:root:Request
+
+Method: GET
+Endpoint: https://automationexercise.com/
+Headers: {'host': 'automationexercise.com', 'accept': '*/*', 'accept-encoding': 'gzip, deflate', 'connection': 'keep-alive', 'content-type': 'application/x-www-form-urlencoded', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36', 'referer': 'https://automationexercise.com/login', 'cookie': 'csrftoken=GvEAx3q12FsKhuk1JyKDMkptN7WTYsNCi5RBUNSJgRk3OlOV4nK9kxnOw77XWqWl; sessionid=digqw0a1jewohnqjhwf2y74vos8915cr'}
+
+INFO:root:Response
+
+Status code: 200
+Endpoint: https://automationexercise.com/
+Headers: {'date': 'Mon, 23 Nov 2026 15:33:19 GMT', 'content-type': 'text/html; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'vary': 'Cookie,Accept-Encoding', 'referrer-policy': 'same-origin', 'x-frame-options': 'DENY', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Phusion Passenger(R) 6.2.2', 'set-cookie': 'csrftoken=GvEAx3q12FsKhuk1JyKDMkptN7WTYsNCi5RBUNSJgRk3OlOV4nK9kxnOw77XWqWl; expires=Mon, 22 Nov 2027 15:33:19 GMT; Max-Age=31449600; Path=/; SameSite=Lax', 'status': '200 OK', 'nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'server': 'cloudflare', 'cf-cache-status': 'DYNAMIC', 'report-to': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=OgjRXxjXKKp69ZFTgmPYyKdYmveSJEVN7HGiUshLdx1JANuzZzJa0IpL%2FrqUrGWp25bcrlITFW9UbCnbHARswkhGxqXS%2FRjijEa6LHYOI2zoE1LBRf4P3zfB5Xl%2Fl2%2FCbIOjGoTVaoRL"}]}', 'content-encoding': 'gzip', 'cf-ray': 'a5f13b40dcd754ed-PIT', 'alt-svc': 'h3=":443"; ma=86400'}
+
+INFO:root:Open [Checkout Page]: /checkout
+INFO:root:Add products to cart
+INFO:root:Add [9] product(s) by id = [7] to cart
+INFO:root:Send request [GET]: /add_to_cart/7
+INFO:httpx:HTTP Request: GET https://automationexercise.com/add_to_cart/7?quantity=9 "HTTP/1.1 200 OK"
+INFO:root:Request
+
+Method: GET
+Endpoint: https://automationexercise.com/add_to_cart/7?quantity=9
+Headers: {'host': 'automationexercise.com', 'accept': '*/*', 'accept-encoding': 'gzip, deflate', 'connection': 'keep-alive', 'content-type': 'application/x-www-form-urlencoded', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36', 'cookie': 'csrftoken=GvEAx3q12FsKhuk1JyKDMkptN7WTYsNCi5RBUNSJgRk3OlOV4nK9kxnOw77XWqWl; sessionid=digqw0a1jewohnqjhwf2y74vos8915cr'}
+
+INFO:root:Response
+
+Status code: 200
+Endpoint: https://automationexercise.com/add_to_cart/7?quantity=9
+Headers: {'date': 'Mon, 23 Nov 2026 15:33:26 GMT', 'content-type': 'text/html; charset=utf-8', 'content-length': '13', 'connection': 'keep-alive', 'vary': 'Cookie', 'referrer-policy': 'same-origin', 'x-frame-options': 'DENY', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Phusion Passenger(R) 6.2.2', 'status': '200 OK', 'server': 'cloudflare', 'cf-cache-status': 'DYNAMIC', 'report-to': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=xHuwsKsEGZpAhyTYCyO7Lo2UFbr8HXNNo7GNaherpU0uyVpYxS%2FhQyFeq6sHMq2rCXvVW1hM%2BBeFIC5Q3Zi1S%2FWZMkeeHm5Lvqg%2B7rAEfe0z7QcnqVAyzr4KgBYb8ewUKpFUS2jxkM7b"}]}', 'nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'cf-ray': 'a5f13b714da9a0e5-PIT', 'alt-svc': 'h3=":443"; ma=86400'}
+
+INFO:root:Add [4] product(s) by id = [24] to cart
+INFO:root:Send request [GET]: /add_to_cart/24
+INFO:httpx:HTTP Request: GET https://automationexercise.com/add_to_cart/24?quantity=4 "HTTP/1.1 200 OK"
+INFO:root:Request
+
+Method: GET
+Endpoint: https://automationexercise.com/add_to_cart/24?quantity=4
+Headers: {'host': 'automationexercise.com', 'accept': '*/*', 'accept-encoding': 'gzip, deflate', 'connection': 'keep-alive', 'content-type': 'application/x-www-form-urlencoded', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36', 'cookie': 'csrftoken=GvEAx3q12FsKhuk1JyKDMkptN7WTYsNCi5RBUNSJgRk3OlOV4nK9kxnOw77XWqWl; sessionid=digqw0a1jewohnqjhwf2y74vos8915cr'}
+
+INFO:root:Response
+
+Status code: 200
+Endpoint: https://automationexercise.com/add_to_cart/24?quantity=4
+Headers: {'date': 'Mon, 23 Nov 2026 15:33:28 GMT', 'content-type': 'text/html; charset=utf-8', 'content-length': '13', 'connection': 'keep-alive', 'vary': 'Cookie', 'referrer-policy': 'same-origin', 'x-frame-options': 'DENY', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Phusion Passenger(R) 6.2.2', 'status': '200 OK', 'server': 'cloudflare', 'cf-cache-status': 'DYNAMIC', 'report-to': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=w%2F6VorfV7COfuzmPANdnbTDPtr%2BUYn3ht%2BntB%2BrKvAk4iaP7s5MqF36yqbNX9xuCiQiWmLjBtJueWqAOAS9tU3T3jbDi79aqx7%2Bm%2BXyJ4dHJ11XSQmbFsS4vXPOwKKGBtIuzehbEpwTm"}]}', 'nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'cf-ray': 'a5f13b7acd39a0e5-PIT', 'alt-svc': 'h3=":443"; ma=86400'}
+
+INFO:root:Add [2] product(s) by id = [41] to cart
+INFO:root:Send request [GET]: /add_to_cart/41
+INFO:httpx:HTTP Request: GET https://automationexercise.com/add_to_cart/41?quantity=2 "HTTP/1.1 503 Service Unavailable"
+INFO:root:Request
+
+Method: GET
+Endpoint: https://automationexercise.com/add_to_cart/41?quantity=2
+Headers: {'host': 'automationexercise.com', 'accept': '*/*', 'accept-encoding': 'gzip, deflate', 'connection': 'keep-alive', 'content-type': 'application/x-www-form-urlencoded', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36', 'cookie': 'csrftoken=GvEAx3q12FsKhuk1JyKDMkptN7WTYsNCi5RBUNSJgRk3OlOV4nK9kxnOw77XWqWl; sessionid=digqw0a1jewohnqjhwf2y74vos8915cr'}
+
+INFO:root:Response
+
+Status code: 503
+Endpoint: https://automationexercise.com/add_to_cart/41?quantity=2
+Headers: {'date': 'Mon, 23 Nov 2026 15:33:28 GMT', 'content-type': 'text/html; charset=UTF-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'cache-control': 'no-cache, no-store, must-revalidate', 'status': '503 Service Unavailable', 'server': 'cloudflare', 'cf-cache-status': 'DYNAMIC', 'report-to': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=A6GAXFjlqeeqWkawFx56au2%2F%2BJqBOKgMeqsdDrKhEFSdqeG1GiN14rss%2Ff7AebhEChSEKTle0%2Bl7vzTPmvqw3Q5oVf%2FM4X92elS6YYmitPlsSuvPdFxyE1kv%2FmDqSNjxYKc0FJT76kEk"}]}', 'nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'cf-ray': 'a5f13b825f4ca0e5-PIT', 'alt-svc': 'h3=":443"; ma=86400'}
+
+INFO:root:Remove current test users from backend
+INFO:root:Delete user with email: gtaylor@test.arrnel.net
+INFO:root:Send request [DELETE]: /deleteAccount
+INFO:httpx:HTTP Request: DELETE https://automationexercise.com/api/deleteAccount "HTTP/1.1 200 OK"
+INFO:root:Request
+
+Method: DELETE
+Endpoint: https://automationexercise.com/api/deleteAccount
+Headers: {'host': 'automationexercise.com', 'accept': '*/*', 'accept-encoding': 'gzip, deflate', 'connection': 'keep-alive', 'content-type': 'application/x-www-form-urlencoded', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36', 'cookie': 'csrftoken=GvEAx3q12FsKhuk1JyKDMkptN7WTYsNCi5RBUNSJgRk3OlOV4nK9kxnOw77XWqWl; sessionid=digqw0a1jewohnqjhwf2y74vos8915cr', 'content-length': '46'}
+
+INFO:root:Response
+
+Status code: 200
+Endpoint: https://automationexercise.com/api/deleteAccount
+Headers: {'date': 'Mon, 23 Nov 2026 15:33:29 GMT', 'content-type': 'text/html; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'vary': 'Accept,Cookie', 'referrer-policy': 'same-origin', 'x-frame-options': 'DENY', 'x-content-type-options': 'nosniff', 'allow': 'OPTIONS, DELETE', 'x-powered-by': 'Phusion Passenger(R) 6.2.2', 'status': '200 OK', 'server': 'cloudflare', 'cf-cache-status': 'DYNAMIC', 'report-to': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=a3y%2FZem41mI0qiZv3%2Fjl1y%2BX0e%2FJPDDdJDnhWqpL%2BRep7Ki4Iz93stt5EzZPcCaqykI8%2FU2JGWH%2BM%2B63bMOpGkSITYen3YWmfRy8Hhhvhs8OwgB6y8Hl%2Fn6AxAor8aREsEW6r7b8gBNL"}]}', 'nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'content-encoding': 'gzip', 'cf-ray': 'a5f13b849c8a96e3-PIT', 'alt-svc': 'h3=":443"; ma=86400'}
+
+WARNING:root:Failed to remove user(s):
+Email = whitejames@test.arrnel.org, password = [12345], test_data_password = [12345]
+Email = jeannedominguez.8488@test.arrnel.io, password = [12345], test_data_password = [12345]
+Email = wcrane.9@test.arrnel.com, password = [12345], test_data_password = [12345]
+Email = pmcmillan.727@test.arrnel.gov, password = [12345], test_data_password = [12345]
+Email = changdaniel@test.arrnel.me, password = [12345], test_data_password = [12345]
+Email = cookeric.3@test.arrnel.io, password = [12345], test_data_password = [12345]
+Email = franktina@test.arrnel.me, password = [12345], test_data_password = [12345]
+Email = nicolegoodman@test.arrnel.com, password = [12345], test_data_password = [12345]
+Email = wendyanderson@test.arrnel.com, password = [12345], test_data_password = [12345]
+Email = raymond75.141@test.arrnel.me, password = [12345], test_data_password = [12345]
+Email = angela02@test.arrnel.io, password = [12345], test_data_password = [12345]
+Email = david13.845@test.arrnel.io, password = [12345], test_data_password = [12345]

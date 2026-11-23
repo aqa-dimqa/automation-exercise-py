@@ -1,0 +1,54 @@
+INFO:root:Open [Login Page]: /login
+INFO:root:Pre sign up
+INFO:root:Fill pre sign up data
+INFO:root:Send sign up user data
+INFO:root:Fill user data
+INFO:root:Check [Account Created] is visible
+INFO:root:Get test video from Selenoid by video id = [test_should_sign_up_with_valid_data['name' length = max]]
+INFO:root:Send request [GET]: /video/test_should_sign_up_with_valid_data['name' length = max].mp4
+INFO:httpx:HTTP Request: GET http://selenoid:4444/video/test_should_sign_up_with_valid_data['name'%20length%20=%20max].mp4 "HTTP/1.1 404 Not Found"
+INFO:root:Request
+
+Method: GET
+Endpoint: http://selenoid:4444/video/test_should_sign_up_with_valid_data['name'%20length%20=%20max].mp4
+Headers: {'host': 'selenoid:4444', 'accept': '*/*', 'accept-encoding': 'gzip, deflate', 'connection': 'keep-alive', 'content-type': 'application/json', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'}
+
+INFO:root:Response
+
+Status code: 404
+Endpoint: http://selenoid:4444/video/test_should_sign_up_with_valid_data['name'%20length%20=%20max].mp4
+Headers: {'content-type': 'text/plain; charset=utf-8', 'x-content-type-options': 'nosniff', 'date': 'Mon, 23 Nov 2026 15:19:39 GMT', 'content-length': '19'}
+
+INFO:root:Send request [GET]: /video/test_should_sign_up_with_valid_data['name' length = max].mp4
+INFO:httpx:HTTP Request: GET http://selenoid:4444/video/test_should_sign_up_with_valid_data['name'%20length%20=%20max].mp4 "HTTP/1.1 200 OK"
+INFO:root:Request
+
+Method: GET
+Endpoint: http://selenoid:4444/video/test_should_sign_up_with_valid_data['name'%20length%20=%20max].mp4
+Headers: {'host': 'selenoid:4444', 'accept': '*/*', 'accept-encoding': 'gzip, deflate', 'connection': 'keep-alive', 'content-type': 'application/json', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'}
+
+INFO:root:Response
+
+Status code: 200
+Endpoint: http://selenoid:4444/video/test_should_sign_up_with_valid_data['name'%20length%20=%20max].mp4
+Headers: {'accept-ranges': 'bytes', 'content-length': '301653', 'content-type': 'video/mp4', 'last-modified': 'Mon, 23 Nov 2026 15:19:39 GMT', 'date': 'Mon, 23 Nov 2026 15:19:43 GMT'}
+
+INFO:root:Remove current test users from backend
+INFO:root:Delete user with email: mgallagher@test.arrnel.com
+INFO:root:Send request [DELETE]: /deleteAccount
+INFO:httpx:HTTP Request: DELETE https://automationexercise.com/api/deleteAccount "HTTP/1.1 503 Service Unavailable"
+INFO:root:Request
+
+Method: DELETE
+Endpoint: https://automationexercise.com/api/deleteAccount
+Headers: {'host': 'automationexercise.com', 'accept': '*/*', 'accept-encoding': 'gzip, deflate', 'connection': 'keep-alive', 'content-type': 'application/x-www-form-urlencoded', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36', 'content-length': '49'}
+
+INFO:root:Response
+
+Status code: 503
+Endpoint: https://automationexercise.com/api/deleteAccount
+Headers: {'date': 'Mon, 23 Nov 2026 15:19:43 GMT', 'content-type': 'text/html; charset=UTF-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'cache-control': 'no-cache, no-store, must-revalidate', 'status': '503 Service Unavailable', 'server': 'cloudflare', 'cf-cache-status': 'DYNAMIC', 'report-to': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=GK6bDJsrXQfVwwYNXFTqr%2FLiUY3HIj3BwwHCD8%2FhIp%2BKyHj%2F2BAPO7ypWkurDkr7cRa6lNpZlQ7uxI%2BS6BLmcixLXHqhTxNlbHQcbQ54ZYMQ4A%2FCqXkDkvgOfTQVESG%2BvOGke0Rr5l%2FL"}]}', 'nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'cf-ray': 'a5f127608d46b26e-PIT', 'alt-svc': 'h3=":443"; ma=86400'}
+
+WARNING:root:Failed to remove user(s):
+Email = bwright@test.arrnel.me, password = [12345], test_data_password = [12345]
+Email = mgallagher@test.arrnel.com, password = [12345], test_data_password = [12345]

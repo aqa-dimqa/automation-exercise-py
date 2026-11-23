@@ -1,0 +1,70 @@
+INFO:root:Open [Login Page]: /login
+INFO:root:Pre sign up
+INFO:root:Fill pre sign up data
+INFO:root:Send sign up user data
+INFO:root:Fill user data
+INFO:root:Check [Account Created] is visible
+INFO:root:Get test video from Selenoid by video id = [test_should_sign_up_with_valid_data['zipcode' length = min + 1]]
+INFO:root:Send request [GET]: /video/test_should_sign_up_with_valid_data['zipcode' length = min + 1].mp4
+INFO:httpx:HTTP Request: GET http://selenoid:4444/video/test_should_sign_up_with_valid_data['zipcode'%20length%20=%20min%20+%201].mp4 "HTTP/1.1 404 Not Found"
+INFO:root:Request
+
+Method: GET
+Endpoint: http://selenoid:4444/video/test_should_sign_up_with_valid_data['zipcode'%20length%20=%20min%20+%201].mp4
+Headers: {'host': 'selenoid:4444', 'accept': '*/*', 'accept-encoding': 'gzip, deflate', 'connection': 'keep-alive', 'content-type': 'application/json', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'}
+
+INFO:root:Response
+
+Status code: 404
+Endpoint: http://selenoid:4444/video/test_should_sign_up_with_valid_data['zipcode'%20length%20=%20min%20+%201].mp4
+Headers: {'content-type': 'text/plain; charset=utf-8', 'x-content-type-options': 'nosniff', 'date': 'Mon, 23 Nov 2026 15:35:34 GMT', 'content-length': '19'}
+
+INFO:root:Send request [GET]: /video/test_should_sign_up_with_valid_data['zipcode' length = min + 1].mp4
+INFO:httpx:HTTP Request: GET http://selenoid:4444/video/test_should_sign_up_with_valid_data['zipcode'%20length%20=%20min%20+%201].mp4 "HTTP/1.1 200 OK"
+INFO:root:Request
+
+Method: GET
+Endpoint: http://selenoid:4444/video/test_should_sign_up_with_valid_data['zipcode'%20length%20=%20min%20+%201].mp4
+Headers: {'host': 'selenoid:4444', 'accept': '*/*', 'accept-encoding': 'gzip, deflate', 'connection': 'keep-alive', 'content-type': 'application/json', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'}
+
+INFO:root:Response
+
+Status code: 200
+Endpoint: http://selenoid:4444/video/test_should_sign_up_with_valid_data['zipcode'%20length%20=%20min%20+%201].mp4
+Headers: {'accept-ranges': 'bytes', 'content-length': '324061', 'content-type': 'video/mp4', 'last-modified': 'Mon, 23 Nov 2026 15:35:35 GMT', 'date': 'Mon, 23 Nov 2026 15:35:38 GMT'}
+
+INFO:root:Remove current test users from backend
+INFO:root:Delete user with email: caitlin20@test.arrnel.net
+INFO:root:Send request [DELETE]: /deleteAccount
+INFO:httpx:HTTP Request: DELETE https://automationexercise.com/api/deleteAccount "HTTP/1.1 200 OK"
+INFO:root:Request
+
+Method: DELETE
+Endpoint: https://automationexercise.com/api/deleteAccount
+Headers: {'host': 'automationexercise.com', 'accept': '*/*', 'accept-encoding': 'gzip, deflate', 'connection': 'keep-alive', 'content-type': 'application/x-www-form-urlencoded', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36', 'content-length': '48'}
+
+INFO:root:Response
+
+Status code: 200
+Endpoint: https://automationexercise.com/api/deleteAccount
+Headers: {'date': 'Mon, 23 Nov 2026 15:35:40 GMT', 'content-type': 'text/html; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'vary': 'Accept,Cookie', 'referrer-policy': 'same-origin', 'x-frame-options': 'DENY', 'x-content-type-options': 'nosniff', 'allow': 'DELETE, OPTIONS', 'x-powered-by': 'Phusion Passenger(R) 6.2.2', 'status': '200 OK', 'server': 'cloudflare', 'cf-cache-status': 'DYNAMIC', 'report-to': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=RJrUeJjK8VaR7Z%2F2GgHT4Ofa0%2FVyZiNmI1KxwN%2Bh2oNp37PDt%2FRU1egS9gWDn2FnArxXJzug%2FK%2FbHXPvjUekzuKqY60646SetbCtUeBRbI0T1ChZ67k4WegTTMGe7phTJZsXoK%2FrmKA8"}]}', 'nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'content-encoding': 'gzip', 'cf-ray': 'a5f13eb53b5254ed-PIT', 'alt-svc': 'h3=":443"; ma=86400'}
+
+WARNING:root:Failed to remove user(s):
+Email = bwright@test.arrnel.me, password = [12345], test_data_password = [12345]
+Email = mgallagher@test.arrnel.com, password = [12345], test_data_password = [12345]
+Email = coxgary@test.arrnel.org, password = [12345], test_data_password = [12345]
+Email = joshua83.37@test.arrnel.net, password = [12345], test_data_password = [12345]
+Email = lambshelley@test.arrnel.org, password = [12345], test_data_password = [12345]
+Email = yhowell@test.arrnel.net, password = [12345], test_data_password = [12345]
+Email = kristyclark.4811@test.arrnel.com, password = [12345], test_data_password = [12345]
+Email = reidivan.1@test.arrnel.io, password = [12345], test_data_password = [12345]
+Email = fcarter@test.arrnel.com, password = [12345], test_data_password = [12345]
+Email = gonzalezchristina.6@test.arrnel.com, password = [12345], test_data_password = [12345]
+Email = bradleysmith@test.arrnel.net, password = [12345], test_data_password = [12345]
+Email = levyrobert.667@test.arrnel.net, password = [12345], test_data_password = [12345]
+Email = yboyd.22@test.arrnel.gov, password = [12345], test_data_password = [12345]
+Email = stephenmartin.068@test.arrnel.me, password = [12345], test_data_password = [12345]
+Email = qburgess.090@test.arrnel.com, password = [12345], test_data_password = [12345]
+Email = leachjames.29@test.arrnel.me, password = [12345], test_data_password = [12345]
+Email = ehenderson.146@test.arrnel.org, password = [12345], test_data_password = [12345]
+Email = brian48.16@test.arrnel.org, password = [12345], test_data_password = [12345]

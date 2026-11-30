@@ -1,0 +1,49 @@
+INFO:root:Get all brand products
+INFO:root:Send request [GET]: /productsList
+INFO:httpx:HTTP Request: GET https://automationexercise.com/api/productsList "HTTP/1.1 200 OK"
+INFO:root:Request
+
+Method: GET
+Endpoint: https://automationexercise.com/api/productsList
+Headers: {'host': 'automationexercise.com', 'accept': '*/*', 'accept-encoding': 'gzip, deflate', 'connection': 'keep-alive', 'content-type': 'application/x-www-form-urlencoded', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'}
+
+INFO:root:Response
+
+Status code: 200
+Endpoint: https://automationexercise.com/api/productsList
+Headers: {'date': 'Mon, 30 Nov 2026 16:07:39 GMT', 'content-type': 'text/html; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'vary': 'Accept,Cookie,Accept-Encoding', 'referrer-policy': 'same-origin', 'x-frame-options': 'DENY', 'x-content-type-options': 'nosniff', 'allow': 'PUT, POST, DELETE, GET, OPTIONS', 'x-powered-by': 'Phusion Passenger(R) 6.2.2', 'status': '200 OK', 'nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'server': 'cloudflare', 'cf-cache-status': 'DYNAMIC', 'report-to': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=9x0pigXPTnCDgqtN5vRqzuAlWc6WswF8%2BtwQjtGEY%2Btzb0lVEAMEXrAj8%2FuL8p8xs8ogq1YrcUWGoiOtYuH%2BP9XfLUnwqC%2F%2Bt55XdiidgZE0XLqYtWsRXWWoIjv%2FaRYxS%2BqRSd%2BDxe9w"}]}', 'content-encoding': 'gzip', 'cf-ray': 'a62b1b3348275e5c-ATL', 'alt-svc': 'h3=":443"; ma=86400'}
+
+INFO:root:Open [Main Page]: /
+INFO:root:Select category = [H&M]
+INFO:root:Click on [Brand filter category stat H&M]
+INFO:root:Check [All Products] has products: {'Men Tshirt', 'Regular Fit Straight Jeans', 'Pure Cotton V-Neck T-Shirt', 'Pure Cotton Neon Green Tshirt', 'Summer White Top'}
+INFO:root:Get test video from Selenoid by video id = [test_brand_filter_show_filtered_products_by_brand]
+INFO:root:Send request [GET]: /video/test_brand_filter_show_filtered_products_by_brand.mp4
+INFO:httpx:HTTP Request: GET http://selenoid:4444/video/test_brand_filter_show_filtered_products_by_brand.mp4 "HTTP/1.1 404 Not Found"
+INFO:root:Request
+
+Method: GET
+Endpoint: http://selenoid:4444/video/test_brand_filter_show_filtered_products_by_brand.mp4
+Headers: {'host': 'selenoid:4444', 'accept': '*/*', 'accept-encoding': 'gzip, deflate', 'connection': 'keep-alive', 'content-type': 'application/json', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'}
+
+INFO:root:Response
+
+Status code: 404
+Endpoint: http://selenoid:4444/video/test_brand_filter_show_filtered_products_by_brand.mp4
+Headers: {'content-type': 'text/plain; charset=utf-8', 'x-content-type-options': 'nosniff', 'date': 'Mon, 30 Nov 2026 16:07:45 GMT', 'content-length': '19'}
+
+INFO:root:Send request [GET]: /video/test_brand_filter_show_filtered_products_by_brand.mp4
+INFO:httpx:HTTP Request: GET http://selenoid:4444/video/test_brand_filter_show_filtered_products_by_brand.mp4 "HTTP/1.1 200 OK"
+INFO:root:Request
+
+Method: GET
+Endpoint: http://selenoid:4444/video/test_brand_filter_show_filtered_products_by_brand.mp4
+Headers: {'host': 'selenoid:4444', 'accept': '*/*', 'accept-encoding': 'gzip, deflate', 'connection': 'keep-alive', 'content-type': 'application/json', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'}
+
+INFO:root:Response
+
+Status code: 200
+Endpoint: http://selenoid:4444/video/test_brand_filter_show_filtered_products_by_brand.mp4
+Headers: {'accept-ranges': 'bytes', 'content-length': '192874', 'content-type': 'video/mp4', 'last-modified': 'Mon, 30 Nov 2026 16:07:45 GMT', 'date': 'Mon, 30 Nov 2026 16:07:49 GMT'}
+
+INFO:root:Remove current test users from backend
